@@ -87,6 +87,7 @@
 #include <utils/formats.h>
 #include <utils/sys.h>
 #include <display/drm/sde_drm.h>
+#include <display/drm/sde_drm_fod.h>
 #include <private/color_params.h>
 #include <utils/rect.h>
 #include <utils/utils.h>

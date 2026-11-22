@@ -24,6 +24,7 @@
 #include <stdint.h>
 #include <utility>
 #include <cmath>
+#include <display/drm/sde_drm_fod.h>
 
 #define __CLASS__ "HWCLayer"
 

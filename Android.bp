@@ -1,4 +1,6 @@
-soong_namespace {}
+soong_namespace {
+    imports: ["device/nothing/phone1"],
+}
 
 soong_config_module_type {
     name: "qtidisplay_cc_defaults",
