@@ -235,9 +235,6 @@ else
 endif
 
 #Modules that will be added in QMAA/Non-QMAA paths
-PRODUCT_SOONG_NAMESPACES += $(DISPLAY_HAL_DIR)/gralloc
-PRODUCT_SOONG_NAMESPACES += $(DISPLAY_HAL_DIR)/init
-PRODUCT_SOONG_NAMESPACES += $(DISPLAY_HAL_DIR)/libdebug
 
 
 QMAA_ENABLED_HAL_MODULES += display
